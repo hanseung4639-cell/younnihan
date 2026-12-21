@@ -79,7 +79,14 @@ a:focus-visible {
   margin-top: 122px;
 }
 .gallery-photo {
+  min-width: 0;
   order: -1;
+}
+.gallery-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
 }
 .biography h1 {
   font-size: 32px;
