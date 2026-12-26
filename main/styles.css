@@ -658,3 +658,43 @@ img {
   .hero-actions { margin-top: 20px; }
   .hero + .projects { margin-top: 36px; }
 }
+
+/* Hero spacing, plus the focus areas as a quiet list on wide screens. */
+.hero-lead,
+.hero-sub { line-height: 1.55; }
+.hero-lead { margin-top: 20px; }
+.hero-sub { margin-top: 16px; }
+@media (min-width: 1000px) {
+  .hero {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 240px;
+    column-gap: 72px;
+    padding: 48px 0 56px;
+  }
+  .hero > * { grid-column: 1; }
+  .hero-focus {
+    grid-column: 2;
+    grid-row: 3 / span 3;
+    align-self: end;
+    display: block;
+    margin: 0;
+    font-size: 18px;
+    line-height: 1.4;
+    letter-spacing: 0;
+    text-transform: none;
+    color: #fff;
+  }
+  .hero-focus li {
+    display: block;
+    padding: 15px 0;
+    border-top: 1px solid #383a40;
+  }
+  .hero-focus li:last-child { padding-bottom: 0; }
+  .hero-focus li:not(:last-child)::after { content: none; }
+}
+@media (min-width: 1240px) {
+  .hero { grid-template-columns: minmax(0, 1fr) 280px; column-gap: 120px; }
+  .hero h1 { font-size: 60px; }
+  .hero-lead,
+  .hero-sub { font-size: 21px; }
+}
