@@ -464,6 +464,10 @@ a:focus-visible,button:focus-visible,.design-panel:focus-visible{outline:2px sol
 .mobile-summary p+p{margin-top:16px}
 [data-node-id="491:641"]{top:9014px}
 
+/* Give both lines of each AEM step title the same readable line height. */
+#aem .design-253 > p,
+#aem .design-254 > p{line-height:1.4}
+
 /* Close the space left by the removed circular progress steps. */
 #aem [data-node-id="477:650"]{top:7119.0px}
 #aem [data-node-id="477:660"]{top:6979.0px}
