@@ -611,10 +611,22 @@ img {
 }
 
 /* Dark hero band: full-width colour without creating horizontal scroll. */
+.portfolio-header {
+  --header-muted: #b9bac1;
+  --header-accent: #f89e17;
+  padding-bottom: 24px;
+  background: #111214;
+  color: #fff;
+  box-shadow: 0 0 0 100vmax #111214;
+  clip-path: inset(0 -100vmax -1px);
+}
+/* Drops the logo's black tile so only the mark shows on the band. */
+.portfolio-header .logo { margin-left: -11px; mix-blend-mode: screen; }
+.portfolio-header a:focus-visible { outline-color: #fff; }
 .hero {
   max-width: none;
-  margin-top: 36px;
-  padding: 56px 0 40px;
+  margin-top: 0;
+  padding: 44px 0 40px;
   background: #111214;
   color: #fff;
   box-shadow: 0 0 0 100vmax #111214;
@@ -659,7 +671,9 @@ img {
   .hero-results { gap: 40px; }
 }
 @media (max-width: 760px) {
-  .hero { margin-top: 24px; padding: 32px 0 20px; }
+  .portfolio-header { padding-bottom: 12px; }
+  .portfolio-header .logo { margin-left: -9px; }
+  .hero { margin-top: 0; padding: 24px 0 20px; }
   .hero-avatar { margin-bottom: 16px; }
   .hero h1 { font-size: clamp(30px, 8vw, 40px); }
   .hero-lead,
