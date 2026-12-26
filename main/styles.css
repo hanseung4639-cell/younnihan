@@ -216,7 +216,7 @@ img {
   font-family: CaseStudy, Arial, sans-serif;
   font-size: 24px;
   line-height: 1.25;
-  font-weight: 400;
+  font-weight: 700;
   letter-spacing: -0.35px;
   margin-top: 6px;
 }
@@ -697,4 +697,9 @@ img {
   .hero h1 { font-size: 60px; }
   .hero-lead,
   .hero-sub { font-size: 21px; }
+}
+
+/* Let the forced title break go where it would strand a word. */
+@media (min-width: 621px) and (max-width: 999px) {
+  .project-card h2 br { display: none; }
 }
