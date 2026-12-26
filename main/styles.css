@@ -646,13 +646,6 @@ img {
 .hero-link-quiet { text-decoration-color: #85878f; }
 .hero-link:focus-visible { outline-color: #fff; }
 .hero + .projects { margin-top: 56px; }
-.project-result {
-  margin: 10px 0 0;
-  font-size: 16px;
-  line-height: 1.5;
-  color: #5d5e65;
-}
-.project-result strong { font-weight: 600; color: #222327; }
 @media (max-width: 760px) {
   .portfolio-header { padding-bottom: 12px; }
   .portfolio-header .logo { margin-left: -9px; }
