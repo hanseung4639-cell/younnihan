@@ -51,18 +51,12 @@ a:focus-visible {
 }
 
 /* A quiet page title keeps this page one level below Home */
-.about-head h1 {
+.about-wrap > h1 {
   font-size: 28px;
   line-height: 1.25;
   font-weight: 400;
 }
-.about-head {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 16px;
-}
-.about-links { display: flex; gap: 8px; }
+.about-links { display: flex; gap: 8px; margin-top: auto; padding-top: 28px; }
 .about-links a {
   display: inline-flex;
   align-items: center;
@@ -93,7 +87,13 @@ a:focus-visible {
   height: auto;
   border-radius: 8px;
 }
-.story { max-width: 680px; }
+/* The buttons sit on the portrait's bottom edge when the text is shorter. */
+.story {
+  display: flex;
+  flex-direction: column;
+  align-self: stretch;
+  max-width: 680px;
+}
 .story h2 {
   margin-bottom: 24px;
   font-size: 20px;
@@ -164,7 +164,7 @@ a:focus-visible {
 }
 @media (max-width: 760px) {
   .about-wrap { width: calc(100% - 40px); margin: 40px auto 72px; }
-  .about-head h1 { font-size: 24px; }
+  .about-wrap > h1 { font-size: 24px; }
   .about-intro { grid-template-columns: minmax(0, 1fr); gap: 28px; margin-top: 24px; }
   .portrait { width: 200px; }
   .story h2 { font-size: 18px; margin-bottom: 16px; }
