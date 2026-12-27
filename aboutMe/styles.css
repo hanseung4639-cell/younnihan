@@ -63,7 +63,9 @@ a:focus-visible {
   font-weight: 500;
   transition: background-color 0.2s ease, color 0.2s ease;
 }
-.about-links a:hover {
+.about-links .primary { border-color: var(--about-ink); background: var(--about-ink); color: white; }
+.about-links .primary:hover { background: #3d3f46; }
+.about-links a:not(.primary):hover {
   border-color: var(--about-ink);
   background: var(--about-ink);
   color: white;
@@ -100,6 +102,41 @@ a:focus-visible {
 .story p { font-size: 16px; line-height: 1.6; }
 .story p + p { margin-top: 16px; }
 
+/* Facts a recruiter looks for first */
+.story .role {
+  display: flex;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+  font-size: 15px;
+  line-height: 24px;
+}
+.role strong,
+.summary strong { color: var(--about-ink); font-weight: 500; }
+.role span::before { content: "·"; margin: 0 8px; }
+.results {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  margin-bottom: 28px;
+}
+.results a { display: block; }
+.results strong {
+  display: block;
+  font-size: 28px;
+  line-height: 36px;
+  font-weight: 500;
+  letter-spacing: -0.5px;
+  white-space: nowrap;
+}
+.results span {
+  display: block;
+  margin-top: 4px;
+  font-size: 14px;
+  line-height: 20px;
+  color: var(--about-muted);
+}
+.results a:hover span { color: var(--about-ink); text-decoration: underline; text-underline-offset: 4px; }
+
 /* Sections share the portrait's column */
 .about-section {
   display: grid;
@@ -120,7 +157,7 @@ a:focus-visible {
   line-height: 24px;
   font-weight: 500;
 }
-.approach { display: grid; gap: 28px; max-width: 680px; }
+.approach { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; }
 .approach p,
 .summary { margin-top: 6px; font-size: 15px; line-height: 1.6; }
 .timeline li {
@@ -151,6 +188,7 @@ a:focus-visible {
 @media (max-width: 1100px) {
   .about-intro,
   .about-section { grid-template-columns: 240px minmax(0, 1fr); gap: 40px; }
+  .approach { grid-template-columns: minmax(0, 1fr); gap: 24px; }
   .timeline li,
   .credentials div { grid-template-columns: minmax(0, 1fr); }
   .summary { grid-column: 1; }
@@ -158,7 +196,20 @@ a:focus-visible {
 @media (max-width: 760px) {
   .about-wrap { width: calc(100% - 40px); margin: 40px auto 72px; }
   .about-intro { grid-template-columns: minmax(0, 1fr); gap: 28px; }
-  .portrait { width: 200px; }
+  .portrait { width: 120px; }
+  .story .role strong { width: 100%; }
+  .story .role strong + span::before { content: none; }
   .story h1 { font-size: 20px; margin-bottom: 16px; }
+  .results { grid-template-columns: minmax(0, 1fr); gap: 0; margin-bottom: 24px; border-top: 1px solid var(--about-line); }
+  .results a {
+    display: grid;
+    grid-template-columns: 128px minmax(0, 1fr);
+    gap: 12px;
+    align-items: center;
+    padding: 12px 0;
+    border-bottom: 1px solid var(--about-line);
+  }
+  .results strong { font-size: 22px; line-height: 28px; }
+  .results span { margin-top: 0; }
   .about-section { grid-template-columns: minmax(0, 1fr); gap: 20px; margin-top: 48px; padding-top: 28px; }
 }
