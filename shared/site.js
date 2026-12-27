@@ -1,8 +1,8 @@
 (() => {
   const contact = {
-    email: "younni.han.designer@gmil.com",
-    phone: "834487132",
-    linkedin: "https://www.linkedin.com/feed/",
+    email: "younni.han.designer@gmail.com",
+    phone: "+353834487132",
+    linkedin: "https://www.linkedin.com/in/younnihan",
   };
   const mountFooter = () => {
     if (document.querySelector("[data-site-footer]")) return;
