@@ -85,3 +85,35 @@ body{background:#000}
 .lg-single-reflection h3{font-size:24px;line-height:1.4;font-weight:600;color:#fff;margin:0 0 20px}
 .lg-single-reflection p{font-size:18px;line-height:1.6;font-weight:300;color:#e6e6e6;max-width:1000px;margin:0}
 .lg-single-reflection p+p{margin-top:24px}
+/* The exported layout is a fixed 1200px; let it follow narrower screens. */
+@media(max-width:1279px){
+ .page-module-scss-module__VXfLrq__page2 .Container1200-module-scss-module__VJyHhq__container{width:calc(100% - 80px)}
+ .page-module-scss-module__VXfLrq__page2 .pageCommon-module-scss-module__Yuanwa__imageWrap{width:100%!important}
+}
+@media(max-width:760px){
+ .page-module-scss-module__VXfLrq__page2 .Container1200-module-scss-module__VJyHhq__container{width:calc(100% - 40px)}
+ .page-module-scss-module__VXfLrq__page2 .pageCommon-module-scss-module__Yuanwa__content .pageCommon-module-scss-module__Yuanwa__contSubTit{margin-top:72px}
+ .page-module-scss-module__VXfLrq__page2 .pageCommon-module-scss-module__Yuanwa__content .pageCommon-module-scss-module__Yuanwa__contTitInfo{font-size:22px;line-height:1.4;margin-bottom:24px}
+ .page-module-scss-module__VXfLrq__page2 .pageCommon-module-scss-module__Yuanwa__contTitInfo br,.page-module-scss-module__VXfLrq__page2 .page-module-scss-module__VXfLrq__case_cell br,.page-module-scss-module__VXfLrq__page2 .page-module-scss-module__VXfLrq__core_box br{display:none}
+ .page-module-scss-module__VXfLrq__page2 .page-module-scss-module__VXfLrq__iteration_box,.page-module-scss-module__VXfLrq__page2 .page-module-scss-module__VXfLrq__core_box,.page-module-scss-module__VXfLrq__page2 .page-module-scss-module__VXfLrq__case_row{display:block}
+ .page-module-scss-module__VXfLrq__page2 .page-module-scss-module__VXfLrq__iteration_box .page-module-scss-module__VXfLrq__info_box{width:100%;padding:24px 20px;border-radius:7px 7px 0 0}
+ .page-module-scss-module__VXfLrq__page2 .page-module-scss-module__VXfLrq__iteration_box .page-module-scss-module__VXfLrq__info_box:nth-of-type(2){margin-top:0;border-radius:0 0 7px 7px}
+ .page-module-scss-module__VXfLrq__page2 .page-module-scss-module__VXfLrq__iteration_box .page-module-scss-module__VXfLrq__info_box.page-module-scss-module__VXfLrq__w_100{border-radius:7px}
+ .page-module-scss-module__VXfLrq__page2 .page-module-scss-module__VXfLrq__infoTxt>strong{display:block!important}
+ .page-module-scss-module__VXfLrq__page2 .page-module-scss-module__VXfLrq__w_100 .page-module-scss-module__VXfLrq__infoTxt strong{display:inline!important}
+ .page-module-scss-module__VXfLrq__page2 .page-module-scss-module__VXfLrq__case_row .page-module-scss-module__VXfLrq__case_cell:nth-of-type(n){width:100%}
+ .page-module-scss-module__VXfLrq__page2 .page-module-scss-module__VXfLrq__case_cell+.page-module-scss-module__VXfLrq__case_cell{margin-top:36px}
+ .page-module-scss-module__VXfLrq__page2 .page-module-scss-module__VXfLrq__case_row .page-module-scss-module__VXfLrq__case_cell p:nth-of-type(2){height:auto;margin:14px 0 10px}
+ .page-module-scss-module__VXfLrq__page2 .page-module-scss-module__VXfLrq__core_box{padding:20px}
+ .page-module-scss-module__VXfLrq__page2 .page-module-scss-module__VXfLrq__core_box li:nth-of-type(n){width:100%}
+ .page-module-scss-module__VXfLrq__page2 .page-module-scss-module__VXfLrq__core_box li+li{margin-top:24px}
+ .page-module-scss-module__VXfLrq__page2 .page-module-scss-module__VXfLrq__core_box .page-module-scss-module__VXfLrq__space,.page-module-scss-module__VXfLrq__page2 .page-module-scss-module__VXfLrq__core_box .page-module-scss-module__VXfLrq__space2{display:none!important}
+ .page-module-scss-module__VXfLrq__page2 .page-module-scss-module__VXfLrq__infoTxt dl,.page-module-scss-module__VXfLrq__page2 .page-module-scss-module__VXfLrq__case_cell dl,.page-module-scss-module__VXfLrq__page2 .page-module-scss-module__VXfLrq__core_box dl{display:flex;gap:8px;line-height:1.4!important}
+ .page-module-scss-module__VXfLrq__page2 .page-module-scss-module__VXfLrq__infoTxt dl+dl,.page-module-scss-module__VXfLrq__page2 .page-module-scss-module__VXfLrq__case_cell dl+dl,.page-module-scss-module__VXfLrq__page2 .page-module-scss-module__VXfLrq__core_box dl+dl{margin-top:4px}
+ .page-module-scss-module__VXfLrq__page2 .page-module-scss-module__VXfLrq__infoTxt dl dt,.page-module-scss-module__VXfLrq__page2 .page-module-scss-module__VXfLrq__case_cell dl dt,.page-module-scss-module__VXfLrq__page2 .page-module-scss-module__VXfLrq__core_box dl dt{flex:none;width:auto!important;top:0!important;font-size:inherit!important}
+ .page-module-scss-module__VXfLrq__page2 .page-module-scss-module__VXfLrq__infoTxt dl dd,.page-module-scss-module__VXfLrq__page2 .page-module-scss-module__VXfLrq__case_cell dl dd,.page-module-scss-module__VXfLrq__page2 .page-module-scss-module__VXfLrq__core_box dl dd{flex:1;width:auto!important;min-width:0;line-height:1.4!important}
+ /* Wide diagrams stay readable: swipe sideways inside their own frame. */
+ .page-module-scss-module__VXfLrq__page2 .Container1200-module-scss-module__VJyHhq__container>.pageCommon-module-scss-module__Yuanwa__imageWrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+ .page-module-scss-module__VXfLrq__page2 .Container1200-module-scss-module__VJyHhq__container>.pageCommon-module-scss-module__Yuanwa__imageWrap>img{display:block;width:760px;max-width:none}
+}
+@media(max-width:480px){.page-module-scss-module__VXfLrq__page2 .lg-full-hero h1.pageCommon-module-scss-module__Yuanwa__mainTit{font-size:clamp(26px,8vw,34px)}}
