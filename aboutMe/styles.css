@@ -110,40 +110,15 @@ a:focus-visible {
   font-size: 15px;
   line-height: 24px;
 }
-.role strong,
-.summary strong { color: var(--about-ink); font-weight: 500; }
+.role strong { color: var(--about-ink); font-weight: 500; }
 .role span::before { content: "·"; margin: 0 8px; }
-.results {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 24px;
-  margin-bottom: 28px;
-}
-.results a { display: block; }
-.results strong {
-  display: block;
-  font-size: 28px;
-  line-height: 36px;
-  font-weight: 500;
-  letter-spacing: -0.5px;
-  white-space: nowrap;
-}
-.results span {
-  display: block;
-  margin-top: 4px;
-  font-size: 14px;
-  line-height: 20px;
-  color: var(--about-muted);
-}
-.results a:hover span { color: var(--about-ink); text-decoration: underline; text-underline-offset: 4px; }
-
-/* Sections share the portrait's column */
+/* Sections share the portrait's column; every row uses the same three columns */
 .about-section {
   display: grid;
   grid-template-columns: 340px minmax(0, 1fr);
   gap: 60px;
-  margin-top: 72px;
-  padding-top: 36px;
+  margin-top: 56px;
+  padding-top: 32px;
   border-top: 1px solid var(--about-line);
 }
 .about-section > h2 {
@@ -159,17 +134,21 @@ a:focus-visible {
 }
 .approach { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; }
 .approach p,
-.summary { margin-top: 6px; font-size: 15px; line-height: 1.6; }
+.summary,
+.credentials .detail { font-size: 15px; line-height: 24px; font-weight: 400; color: var(--about-muted); }
+.approach p { margin-top: 4px; }
 .timeline li {
   display: grid;
-  grid-template-columns: 170px minmax(0, 1fr);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   column-gap: 32px;
 }
-.timeline li + li { margin-top: 36px; }
+.timeline li + li { margin-top: 20px; padding-top: 20px; border-top: 1px solid var(--about-line); }
+.timeline h3 { font-size: 20px; line-height: 28px; text-wrap: balance; }
+.timeline .date,
+.timeline .summary { padding-top: 2px; }
 .timeline .date,
 .position p,
-.credentials dt,
-.credentials span {
+.credentials dt {
   font-size: 14px;
   line-height: 24px;
   font-weight: 400;
@@ -177,21 +156,18 @@ a:focus-visible {
 }
 .timeline .date,
 .credentials dt { white-space: nowrap; font-variant-numeric: tabular-nums; }
-.summary { grid-column: 2; }
 .credentials div {
   display: grid;
-  grid-template-columns: 170px minmax(0, 1fr);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   column-gap: 32px;
 }
-.credentials div + div { margin-top: 28px; }
-.credentials span { display: block; }
+.credentials div + div { margin-top: 20px; }
 @media (max-width: 1100px) {
   .about-intro,
   .about-section { grid-template-columns: 240px minmax(0, 1fr); gap: 40px; }
   .approach { grid-template-columns: minmax(0, 1fr); gap: 24px; }
   .timeline li,
   .credentials div { grid-template-columns: minmax(0, 1fr); }
-  .summary { grid-column: 1; }
 }
 @media (max-width: 760px) {
   .about-wrap { width: calc(100% - 40px); margin: 40px auto 72px; }
@@ -200,16 +176,5 @@ a:focus-visible {
   .story .role strong { width: 100%; }
   .story .role strong + span::before { content: none; }
   .story h1 { font-size: 20px; margin-bottom: 16px; }
-  .results { grid-template-columns: minmax(0, 1fr); gap: 0; margin-bottom: 24px; border-top: 1px solid var(--about-line); }
-  .results a {
-    display: grid;
-    grid-template-columns: 128px minmax(0, 1fr);
-    gap: 12px;
-    align-items: center;
-    padding: 12px 0;
-    border-bottom: 1px solid var(--about-line);
-  }
-  .results strong { font-size: 22px; line-height: 28px; }
-  .results span { margin-top: 0; }
   .about-section { grid-template-columns: minmax(0, 1fr); gap: 20px; margin-top: 48px; padding-top: 28px; }
 }
