@@ -127,13 +127,12 @@ a:focus-visible {
 .approach p,
 .summary { margin-top: 10px; font-size: 16px; line-height: 1.6; }
 .about-section .approach p { margin-top: 2px; font-size: 14px; }
-.summary strong { color: var(--about-ink); font-weight: 600; }
 .timeline li {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr) auto;
   column-gap: 32px;
 }
-.timeline li + li { margin-top: 44px; }
+.timeline li + li { margin-top: 32px; }
 .timeline .date { line-height: 28px; }
 .timeline .date,
 .position p,
@@ -146,7 +145,8 @@ a:focus-visible {
 }
 .timeline .date,
 .credentials dt { white-space: nowrap; font-variant-numeric: tabular-nums; }
-.summary { grid-column: 1 / -1; max-width: 680px; }
+.about-section .position p { margin-top: 2px; font-size: 16px; color: var(--about-ink); }
+.timeline .summary { margin-top: 2px; line-height: 24px; font-weight: 500; color: var(--about-ink); text-wrap: balance; }
 .credentials dd { font-size: 15px; font-weight: 400; }
 .credentials dt { grid-column: 2; }
 .credentials dd { grid-column: 1; grid-row: 1; }
